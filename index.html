@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LuxStay Hotel</title>
+  <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!--  HEADER  -->
+  <header class="header">
+    <div class="header-inner">
+
+      <div class="logo">
+        Lux<span>Stay</span>
+      </div>
+
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#rooms" class="nav-link">Rooms</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#booking" class="nav-link">Booking</a>
+
+        <button class="login-btn" id="loginBtn">Login</button>
+        <span class="user-name" id="userName" style="display:none;"></span>
+
+
+        <button class="dark-btn" id="darkToggle"><span><i class="fa-solid fa-moon"></i></span></button>
+      </nav>
+
+      <div class="menu-btn" id="menuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="images/hero-video.mp4" type="video/mp4">
+      Your browser does not support HTML5 video.
+    </video>
+
+    <div class="hero-text animate">
+      <h1>Luxury Meets Comfort</h1>
+      <p>Experience world-class hospitality</p>
+      <button id="bookBtn">Book Now</button>
+    </div>
+  </section>
+
+<!-- ================= ROOMS ================= -->
+<section class="rooms" id="rooms">
+  <h2 class="section-title animate">Our Rooms</h2>
+
+  <div class="room-grid">
+    <!-- ROOM CARD 1 -->
+    <div class="room-card animate">
+      <div class="room-img">
+        <img src="images/executive-suite.jpg" alt="Deluxe Room">
+        <span class="badge available">Available</span>
+      </div>
+      <div class="room-info">
+        <h3>Deluxe Room</h3>
+        <p>Experience comfort with style and elegance.</p>
+        <p class="price">₦45,000 / night</p>
+        <button>Book Now</button>
+      </div>
+    </div>
+
+    <!-- ROOM CARD 2 -->
+    <div class="room-card animate">
+      <div class="room-img">
+        <img src="images/deluxe-room.jpg" alt="Executive Suite">
+        <span class="badge unavailable">Unavailable</span>
+      </div>
+      <div class="room-info">
+        <h3>Executive Suite</h3>
+        <p>Luxury and space with a stunning view.</p>
+        <p class="price">₦75,000 / night</p>
+        <button>Book Now</button>
+      </div>
+    </div>
+
+    <!-- ROOM CARD 3 -->
+    <div class="room-card animate">
+      <div class="room-img">
+        <img src="images/standard-room.jpg" alt="Standard Room">
+        <span class="badge available">Available</span>
+      </div>
+      <div class="room-info">
+        <h3>Standard Room</h3>
+        <p>Cozy and modern, perfect for a short stay.</p>
+        <p class="price">₦30,000 / night</p>
+        <button>Book Now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services">
+  <h2 class="section-title animate">Our Services</h2>
+
+  <div class="service-grid">
+    <!-- SERVICE 1 -->
+    <div class="service-card animate">
+      <div class="service-img">
+        <!-- Comment: replace with your image, e.g., spa.jpg -->
+        <img src="images/spa.jpg" alt="Spa & Wellness">
+      </div>
+      <div class="service-text">
+        <h3>Spa & Wellness</h3>
+        <p>Relax and rejuvenate with our world-class spa treatments and wellness facilities.</p>
+        <button>Learn More</button>
+      </div>
+    </div>
+
+    <!-- SERVICE 2 -->
+    <div class="service-card animate reverse">
+      <div class="service-img">
+        <img src="images/dinning.jpg" alt="Fine Dining">
+      </div>
+      <div class="service-text">
+        <h3>Fine Dining</h3>
+        <p>Enjoy exquisite culinary experiences crafted by top chefs from around the world.</p>
+        <button>Learn More</button>
+      </div>
+    </div>
+
+    <!-- SERVICE 3 -->
+    <div class="service-card animate">
+      <div class="service-img">
+        <img src="images/pool.jpg" alt="Pool & Recreation">
+      </div>
+      <div class="service-text">
+        <h3>Pool & Recreation</h3>
+        <p>Swim, unwind, and have fun in our luxurious pools and recreation areas.</p>
+        <button>Learn More</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+ <section id="booking" class="booking-section">
+        <div class="booking-info">
+            <h1>Book Your Stay</h1>
+            <p>Experience luxury and comfort at the heart of the city.</p>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+            <div class="booking-group">
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin" required>
+            </div>
+            <div class="booking-group">
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout" required>
+            </div>
+            <div class="booking-group">
+                <label for="guests">Guests</label>
+                <select id="guests" required>
+                    <option value="">Select Guests</option>
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                </select>
+            </div>
+            <div class="booking-group">
+                <label for="room">Room Type</label>
+                <select id="room" required>
+                    <option value="">Select Room</option>
+                    <option value="standard">Standard</option>
+                    <option value="deluxe">Deluxe</option>
+                    <option value="suite">Suite</option>
+                </select>
+            </div>
+            <button type="submit" class="booking-button">Book Now</button>
+        </form>
+    </section>
+
+<!-- ================= LOGIN MODAL ================= -->
+<!-- Login Modal -->
+<div class="login-modal" id="loginModal">
+    <div class="login-modal-content">
+        <button class="login-close" id="closeLogin">&times;</button>
+
+        <h2>Welcome Back</h2>
+        <p>Login to manage your bookings</p>
+
+        <form class="login-form">
+            <div class="login-group">
+                <label>Email</label>
+                <input type="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="login-group password-group">
+              <label>Password</label>
+              <input 
+                  type="password" 
+                  id="passwordInput"
+                  placeholder="••••••••" 
+                  required
+              >
+              <button type="button" class="toggle-password" id="togglePassword">
+                  Show
+              </button>
+            </div>
+
+            <button class="login-btn" id="loginBtn">Login</button>
+
+            <p class="login-footer-text">
+              Don't have an account? <a href="#" id="openSignup">Sign up</a>
+            </p>
+
+        </form>
+    </div>
+</div>
+
+<div class="signup-modal" id="signupModal">
+    <div class="login-modal-content">
+        <button class="login-close" id="closeSignup">&times;</button>
+
+        <h2>Create Account</h2>
+        <p>Sign up to start booking with LuxStay</p>
+
+        <form class="login-form" id="signupForm">
+          <div class="login-group">
+              <label>Full Name</label>
+              <input type="text" id="signupName" required>
+          </div>
+
+
+            <div class="login-group">
+                <label>Email</label>
+                <input type="email" placeholder="you@example.com" required>
+            </div>
+
+            <div class="login-group password-group">
+                <label>Password</label>
+                <input type="password" id="signupPassword" required>
+                <button type="button" class="toggle-password" id="toggleSignupPassword">
+                    Show
+                </button>
+            </div>
+
+            <button type="submit" class="login-btn">Create Account</button>
+
+            <p class="login-footer-text">
+                Already have an account? <a href="#" id="backToLogin">Login</a>
+            </p>
+        </form>
+    </div>
+</div>
+
+
+<footer class="luxstay-footer">
+    <div class="luxstay-footer-container">
+
+        <!-- Brand -->
+        <div class="luxstay-footer-brand">
+            <h2>LuxStay</h2>
+            <p>Luxury stays designed for comfort, elegance, and unforgettable experiences.</p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="luxstay-footer-links">
+            <h3>Navigation</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#booking">Booking</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="luxstay-footer-contact">
+            <h3>Contact</h3>
+            <p>Email: info@luxstay.com</p>
+            <p>Phone: +234 800 123 4567</p>
+            <p>Lagos, Nigeria</p>
+        </div>
+
+    </div>
+
+    <div class="luxstay-footer-bottom">
+        <p>© 2026 LuxStay. All rights reserved.</p>
+    </div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
